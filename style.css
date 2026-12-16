@@ -418,3 +418,21 @@ section[id] { scroll-margin-top: 24px; }
   html:not([data-effects="running"]) { scroll-behavior: auto; }
   html:not([data-effects="running"]) *, html:not([data-effects="running"]) *::before, html:not([data-effects="running"]) *::after { animation: none !important; transition: none !important; }
 }
+
+.project-vigia { --kind: var(--teal); }
+.vigia-links { display: flex; flex-wrap: wrap; column-gap: 22px; }
+.vigia-links a:last-child { color: var(--teal); }
+.vigia-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  align-content: center;
+  padding: clamp(16px, 2vw, 26px);
+  background: var(--surface-deep);
+}
+.vigia-gallery a { display: block; cursor: zoom-in; border: 1px solid var(--line); }
+.vigia-gallery a:hover { border-color: var(--accent); }
+.vigia-gallery img { display: block; width: 100%; height: auto; }
+.vigia-gallery a:first-child { grid-column: 1 / -1; }
+.vigia-gallery a:not(:first-child) img { aspect-ratio: 1.55; object-fit: cover; object-position: 50% 25%; }
+.vigia-gallery a:last-child img { object-position: 50% 19%; }
